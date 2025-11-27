@@ -26,7 +26,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pytest pytest-html
+          pip install pytest pytest-html numpy
 
       # 4. Запуск тестов + генерация HTML отчёта
       - name: Run tests and generate HTML report
